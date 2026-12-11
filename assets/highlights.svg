@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Highlights: 0.77 mIoU in adverse weather; 2.24x faster TensorRT INT8; 100 percent coverage with noisy, late and dropped sensor data; 48 of 48 correct test verdicts">
+<rect width="1200" height="150" rx="14" fill="#0E1B2C"/>
+<text x="40" y="72" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#8AE3CD">0.77</text>
+<text x="40" y="100" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#D3DFEA">mIoU in fog, rain, snow</text>
+<text x="40" y="120" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#93A6BA">and night (Master’s thesis)</text>
+<rect x="308" y="32" width="1" height="86" fill="#2B4157"/>
+<text x="330" y="72" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#8AE3CD">2.24×</text>
+<text x="330" y="100" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#D3DFEA">faster TensorRT INT8</text>
+<text x="330" y="120" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#93A6BA">vs. FP32 on a GTX 1650</text>
+<rect x="598" y="32" width="1" height="86" fill="#2B4157"/>
+<text x="620" y="72" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#8AE3CD">100 %</text>
+<text x="620" y="100" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#D3DFEA">coverage with noisy, late</text>
+<text x="620" y="120" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#93A6BA">and dropped sensor data</text>
+<rect x="888" y="32" width="1" height="86" fill="#2B4157"/>
+<text x="910" y="72" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#8AE3CD">48 / 48</text>
+<text x="910" y="100" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#D3DFEA">correct verdicts from my</text>
+<text x="910" y="120" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#93A6BA">HMI test bench</text>
+</svg>
