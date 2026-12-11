@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Shiv Chaudhary - Computer Vision, Robotics and ML Engineering">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E1B2C"/>
+      <stop offset="1" stop-color="#132A3D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.55" r="0.45">
+      <stop offset="0" stop-color="#8AE3CD" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8AE3CD" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#glow)"/>
+
+  <!-- sensor sweep: rings and scan points around an ego vehicle -->
+  <g transform="translate(985 162)" fill="none" stroke="#8AE3CD">
+    <circle r="40" stroke-opacity="0.35"/>
+    <circle r="78" stroke-opacity="0.25"/>
+    <circle r="116" stroke-opacity="0.16"/>
+    <circle r="154" stroke-opacity="0.09"/>
+    <path d="M0 0 L150 -62 A162 162 0 0 1 150 62 Z" fill="#8AE3CD" fill-opacity="0.07" stroke="none"/>
+    <rect x="-11" y="-6" width="22" height="12" rx="3" fill="#8AE3CD" stroke="none"/>
+  </g>
+  <g fill="#8AE3CD">
+    <circle cx="1060" cy="132" r="2.4" opacity="0.9"/><circle cx="1072" cy="139" r="2.4" opacity="0.8"/>
+    <circle cx="1083" cy="147" r="2.4" opacity="0.9"/><circle cx="1090" cy="158" r="2.4" opacity="0.7"/>
+    <circle cx="1094" cy="170" r="2.4" opacity="0.8"/><circle cx="1088" cy="182" r="2.4" opacity="0.6"/>
+    <circle cx="1112" cy="120" r="2" opacity="0.5"/><circle cx="1124" cy="160" r="2" opacity="0.45"/>
+    <circle cx="1118" cy="196" r="2" opacity="0.4"/><circle cx="1041" cy="210" r="2" opacity="0.35"/>
+    <circle cx="930" cy="95" r="2" opacity="0.3"/><circle cx="905" cy="230" r="2" opacity="0.25"/>
+  </g>
+  <rect x="1050" y="122" width="52" height="70" rx="4" fill="none" stroke="#FFD166" stroke-width="1.6" opacity="0.9"/>
+  <text x="1050" y="115" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#FFD166" opacity="0.9">car 0.94</text>
+
+  <!-- text -->
+  <rect x="56" y="58" width="44" height="4" rx="2" fill="#8AE3CD"/>
+  <text x="56" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="2" fill="#8AE3CD">PERCEPTION · ROBOTICS · ML</text>
+  <text x="54" y="152" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#FFFFFF">Shiv Chaudhary</text>
+  <text x="56" y="192" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#E6EEF5">Computer Vision, Robotics &amp; ML Engineering</text>
+  <text x="56" y="232" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#B9C7D6">I build perception systems, integrate sensors on real hardware,</text>
+  <text x="56" y="256" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#B9C7D6">and measure how models behave under changing conditions.</text>
+</svg>
